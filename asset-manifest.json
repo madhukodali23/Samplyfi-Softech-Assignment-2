@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Samplyfi-Softech-Assignment-2/static/css/main.d1719353.css",
+    "main.js": "/Samplyfi-Softech-Assignment-2/static/js/main.f79e236f.js",
+    "static/js/453.3669aeaf.chunk.js": "/Samplyfi-Softech-Assignment-2/static/js/453.3669aeaf.chunk.js",
+    "index.html": "/Samplyfi-Softech-Assignment-2/index.html",
+    "main.d1719353.css.map": "/Samplyfi-Softech-Assignment-2/static/css/main.d1719353.css.map",
+    "main.f79e236f.js.map": "/Samplyfi-Softech-Assignment-2/static/js/main.f79e236f.js.map",
+    "453.3669aeaf.chunk.js.map": "/Samplyfi-Softech-Assignment-2/static/js/453.3669aeaf.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d1719353.css",
+    "static/js/main.f79e236f.js"
+  ]
+}
