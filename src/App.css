@@ -1,38 +1,63 @@
-.App {
-  text-align: center;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  padding: 20px;
+  overflow-x: hidden;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.profile-list {
   display: flex;
   flex-direction: column;
   align-items: center;
+  gap: 20px;
+}
+.profile-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.ant-card-cover {
+  align-self: center;
+}
+.profile-img {
+  width: 100%;
+  max-width: 280px;
+}
+.profile-content {
+  align-self: start;
+  width: 100%;
+}
+.p-details {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #000;
+  margin: 5px 0;
+}
+.loader-container {
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-items: center;
 }
-
-.App-link {
-  color: #61dafb;
+@media screen and (min-width: 768px){
+  .profile-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .profile-card {
+    width: 31.33%;
+  } 
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+@media screen and (min-width: 1400px){
+  .profile-card {
+    width: 23.4%;
+  } 
 }
